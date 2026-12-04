@@ -4,7 +4,7 @@
 
 Training and evaluation code for the paper:
 
-> G. Briia, I. Turkin. Automated website aesthetic evaluation using Vision Transformers with progressive fine-tuning., 2026.
+> G. Briia, I. Turkin, O. Liubimov, L. Volobuieva. Automated website aesthetic evaluation using Vision Transformers with progressive fine-tuning. *Radioelectronic and Computer Systems*, 2026(3), 2026. [Article page](https://nti.khai.edu/index.php/reks/article/view/3709)
 
 The paper compares three pre-training paradigms (supervised ViT/DeiT, self-supervised DINOv2, vision-language CLIP) for predicting human aesthetic ratings of website screenshots. Models are adapted with a three-phase fine-tuning protocol: the regression head is trained first, then the last four encoder blocks with layer-wise learning rate decay, then the full network at a reduced rate. CLIP-Base came out on top (Pearson r = 0.680 on the WDP test set, r = 0.720 in 5-fold CV on the R&G dataset).
 
@@ -56,11 +56,16 @@ MIT, see [LICENSE](LICENSE).
 
 ## Citation
 
+See [CITATION.cff](CITATION.cff), or:
+
 ```bibtex
 @article{briia2026vit,
-  author  = {Briia, Glib and Turkin, Ihor},
-  title   = {Automated website aesthetic evaluation using Vision Transformers with progressive fine-tuning},
-  journal = {},
-  year    = {2026}
+  author  = {Briia, Glib and Turkin, Ihor and Liubimov, Oleksandr and Volobuieva, Lina},
+  title   = {Automated website aesthetic evaluation using {Vision Transformers} with progressive fine-tuning},
+  journal = {Radioelectronic and Computer Systems},
+  volume  = {2026},
+  number  = {3},
+  year    = {2026},
+  url     = {https://nti.khai.edu/index.php/reks/article/view/3709}
 }
 ```
